@@ -1,0 +1,20 @@
+Images du site FasoPlast
+
+Pour remplacer une image, déposez un fichier portant le même numéro (01.jpg, 01.webp ou 01.png).
+Si plusieurs formats existent pour un numéro, l'ordre de priorité est : webp, jpg, jpeg, png.
+Un numéro sans fichier affiche un emplacement vide.
+
+01  Hero — vidéo/photo d'arrière-plan
+02  Le projet — photo (sert aussi à la transition plein écran)
+03  Comment ça marche — étape 1 Repérer
+04  Comment ça marche — étape 2 Signaler
+05  Comment ça marche — étape 3 Vérifier
+06  Comment ça marche — étape 4 Traiter
+07  À propos — photo
+08  Partenaires — logo 1
+09  Partenaires — logo 2
+10  Partenaires — logo 3
+11  Partenaires — logo 4
+12  Page détail du projet — photo plein écran
+
+Conseil : 1600 px de large maximum, format WebP ou JPG, moins de 300 Ko par image.
